@@ -6,14 +6,12 @@
 
 QGIS нь R-мод, QIX индексийн өмнөх ба дараах хугацаа, нэгдсэн хүснэгт ба график гаргана. 11-р лабын өгөгдөлтэй бол `LAB11_RIVERS`, `LAB11_ROADS`-д замыг өгнө. Өгөөгүй үед ижил seed-тэй жишээ давхаргыг ашиглана.
 
-**Ажиллуулах**
+## Үр дүнгийн зураг
 
-1. Энэ хавтсанд PowerShell нээгээд `py -3 performance.py` командыг ажиллуулна.
-2. QGIS 3 → Plugins → Python Console хэсэгт доорх командыг оруулаад энэ хавтасны `qgis_index.py` файлыг сонгоно.
+**Торон индексийн нүдний хэмжээ ба хугацаа**
 
-```python
-from qgis.PyQt.QtWidgets import QFileDialog
-import runpy
-script = QFileDialog.getOpenFileName(None, "QGIS скрипт сонгох", "", "*.py")[0]
-if script: runpy.run_path(script, run_name="__main__")
-```
+![Торон индексийн нүдний хэмжээ ба хугацаа](screenshots/python.png)
+
+**Python ба QGIS-ийн огтлолцол олох хугацаа**
+
+![Python ба QGIS-ийн огтлолцол олох хугацаа](screenshots/qgis.png)
